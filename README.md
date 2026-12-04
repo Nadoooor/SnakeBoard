@@ -1,3 +1,7 @@
+<!-- boardrepo-badge:v1 -->
+[![View on BoardRepo](https://boardrepo.com/badge/github.svg?v=2)](https://boardrepo.com/b/d795a6d4-7243-437a-b42b-2c7173fb2ca9?ref=github-readme)
+<!-- /boardrepo-badge:v1 -->
+
 # SnakeBoard
 It is a custom keycool84 size keyboard with dual oled screens and a rotary encoder.<br>
 I made this project to improve my cad skills and pcb designing skills. Also, i need a good keyboard to write my homework with.<br>
